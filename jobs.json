@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-22 06:38",
+    "updated_at": "2026-12-23 05:53",
     "version": "V3-wide",
     "sources": [
       "中国航天科工集团有限公司2027届校园招聘",
@@ -503,7 +503,7 @@
       "summary": "岗位职责 （ 一 ） 围绕实验室使命定位和主攻方向，规划、组织、推进相关学科领域方向的科研项目和科研管理； （ 二 ） 推进实验室研究工作的多学科交叉融合，加强实 验室对外学术交流，提升实验室在国内外的知名度 ； （三） 规划和推进相关学科领域方向的实验平台建设； （四） 配合主任完成实验室发展建设规划并组织落实； （五） 培养和引进相关学科领域方向的优秀学术带头人和青年骨干； （ 六 ） 领导交办的其他任务。 三、 选聘条件 （ 一 ） 力学及相关领域方向的优秀人才，在本领域具有卓越创新能力和发展潜力，并具有较高",
       "updated": "2026-09-23",
       "deadline": "",
-      "score": 98,
+      "score": 95,
       "source_name": "中国科学院力学研究所官网",
       "url": "https://imech.cas.cn/zpxx/202609/t20260923_8286433.html",
       "apply_url": "https://imech.cas.cn/zpxx/202609/t20260923_8286433.html",
@@ -952,109 +952,6 @@
         "2027",
         "机械",
         "科研"
-      ]
-    },
-    {
-      "id": "ad9347e490f1f71c",
-      "company": "惠阳航空螺旋桨有限责任公司",
-      "title": "气动设计员",
-      "location": "保定",
-      "org_type": "央企/国企",
-      "industry": "航空航天",
-      "degree": "学历见公告",
-      "major": "",
-      "summary": "惠阳航空螺旋桨有限责任公司 气动设计员 校园招聘 研发设计类 河北省-保定 发布时间：2026-07-15",
-      "updated": "2026-07-15",
-      "deadline": "",
-      "score": 42,
-      "source_name": "军工人才网校招职位",
-      "url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fd93cf856c3f733f7d3e&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "apply_url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fd93cf856c3f733f7d3e&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "tags": [
-        "研发",
-        "气动"
-      ]
-    },
-    {
-      "id": "0f108b1609bcd322",
-      "company": "惠阳航空螺旋桨有限责任公司",
-      "title": "复材结构设计员",
-      "location": "保定",
-      "org_type": "央企/国企",
-      "industry": "航空航天",
-      "degree": "学历见公告",
-      "major": "",
-      "summary": "惠阳航空螺旋桨有限责任公司 复材结构设计员 校园招聘 研发设计类 河北省-保定 发布时间：2026-07-15",
-      "updated": "2026-07-15",
-      "deadline": "",
-      "score": 42,
-      "source_name": "军工人才网校招职位",
-      "url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fe32cf856c3f733f7d43&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "apply_url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fe32cf856c3f733f7d43&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "tags": [
-        "研发",
-        "结构"
-      ]
-    },
-    {
-      "id": "abaeff5461550975",
-      "company": "惠阳航空螺旋桨有限责任公司",
-      "title": "系统总体设计员",
-      "location": "保定",
-      "org_type": "央企/国企",
-      "industry": "航空航天",
-      "degree": "学历见公告",
-      "major": "",
-      "summary": "惠阳航空螺旋桨有限责任公司 系统总体设计员 校园招聘 研发设计类 河北省-保定 发布时间：2026-07-15",
-      "updated": "2026-07-15",
-      "deadline": "",
-      "score": 42,
-      "source_name": "军工人才网校招职位",
-      "url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fe92cf856c3f733f7d44&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "apply_url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fe92cf856c3f733f7d44&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "tags": [
-        "研发",
-        "总体"
-      ]
-    },
-    {
-      "id": "9b16d7af1144ccb5",
-      "company": "惠阳航空螺旋桨有限责任公司",
-      "title": "系统工程设计员",
-      "location": "保定",
-      "org_type": "央企/国企",
-      "industry": "航空航天",
-      "degree": "学历见公告",
-      "major": "",
-      "summary": "惠阳航空螺旋桨有限责任公司 系统工程设计员 校园招聘 研发设计类 河北省-保定 发布时间：2026-07-15",
-      "updated": "2026-07-15",
-      "deadline": "",
-      "score": 40,
-      "source_name": "军工人才网校招职位",
-      "url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fcdecf856c3f733f7d39&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "apply_url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fcdecf856c3f733f7d39&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "tags": [
-        "研发"
-      ]
-    },
-    {
-      "id": "438b6705f64ebb6c",
-      "company": "惠阳航空螺旋桨有限责任公司",
-      "title": "适航设计员",
-      "location": "保定",
-      "org_type": "央企/国企",
-      "industry": "航空航天",
-      "degree": "学历见公告",
-      "major": "",
-      "summary": "惠阳航空螺旋桨有限责任公司 适航设计员 校园招聘 研发设计类 河北省-保定 发布时间：2026-07-15",
-      "updated": "2026-07-15",
-      "deadline": "",
-      "score": 40,
-      "source_name": "军工人才网校招职位",
-      "url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fcaacf856c3f733f7d37&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "apply_url": "https://www.jgrc.cn/hrbj/position/detail?positionId=6a55fcaacf856c3f733f7d37&recruitmentType=CAMPUSRECRUITMENT&currentLang=zh_CN",
-      "tags": [
-        "研发"
       ]
     }
   ]
